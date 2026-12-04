@@ -11,7 +11,7 @@ Esta pasta contém a primeira estrutura do banco de dados da REI PET HOME.
 ## Como criar o banco
 1. Entre na conta Google que será dona dos dados.
 2. Acesse https://script.google.com/ e crie um **Novo projeto**.
-3. Abra o arquivo `Code.gs), apague o conteúdo inicial e cole o conteúdo do arquivo `backend/Code.gs` deste repositório.
+3. No editor, abra o arquivo `Code.gs`, apague o conteúdo inicial e cole o conteúdo de `backend/Code.gs` deste repositório.
 4. Salve o projeto com o nome **REI PET HOME — Backend**.
 5. No seletor de funções, escolha `initializeReiPet` e clique em **Executar**.
 6. O Google pedirá autorização para criar e editar uma planilha no seu Drive. Confira que está usando a conta correta e autorize.
